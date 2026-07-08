@@ -4,3 +4,4 @@ firebase-admin==7.5.0
 pydantic-settings==2.14.2
 python-dotenv==1.2.2
 python-multipart==0.0.32
+gunicorn==23.0.0
